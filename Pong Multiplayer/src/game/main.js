@@ -2,23 +2,25 @@ import { Boot, MenuState } from './scenes/MenuState';
 import { Preloader } from './scenes/Preloader';
 import { LobbyState } from './scenes/LobbyState';
 import { JoinState } from './scenes/JoinState';
-import { PlayState } from './scenes/PlayState';
+import { Game } from './scenes/PlayState';
 import { AUTO, Game as PhaserGame, Scale } from 'phaser';
 
-//  Find out more information about the Game Config at:
-//  https://docs.phaser.io/api-documentation/typedef/types-core#gameconfig
 const config = {
     type: AUTO,
     width: 1024,
     height: 768,
     parent: 'game-container',
-    backgroundColor: '#028af8',
-    dom: {
-        createContainer: true
-    },
+    backgroundColor: '#000000',
     scale: {
         mode: Scale.FIT,
         autoCenter: Scale.CENTER_BOTH
+    },
+    physics: {
+        default: 'arcade',
+        arcade: {
+            gravity: { y: 0 },
+            debug: false
+        }
     },
     scene: [
         Boot,
@@ -26,7 +28,7 @@ const config = {
         MenuState,
         LobbyState,
         JoinState,
-        PlayState,
+        Game,
     ]
 };
 
