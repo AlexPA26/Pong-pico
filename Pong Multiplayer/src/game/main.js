@@ -1,8 +1,8 @@
-import { Boot } from './scenes/MenuState';
+import { Boot, MenuState } from './scenes/MenuState';
 import { Preloader } from './scenes/Preloader';
-import { MainMenu } from './scenes/LobbyState';
+import { LobbyState } from './scenes/LobbyState';
+import { JoinState } from './scenes/JoinState';
 import { Game } from './scenes/PlayState';
-import { GameOver } from './scenes/JoinState';
 import { AUTO, Game as PhaserGame, Scale } from 'phaser';
 
 //  Find out more information about the Game Config at:
@@ -20,9 +20,10 @@ const config = {
     scene: [
         Boot,
         Preloader,
-        MainMenu,
+        MenuState,
+        LobbyState,
+        JoinState,
         Game,
-        GameOver
     ]
 };
 

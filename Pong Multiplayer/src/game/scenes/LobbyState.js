@@ -1,10 +1,10 @@
 import { Scene } from 'phaser';
 
-export class MainMenu extends Scene
+export class LobbyState extends Scene
 {
     constructor ()
     {
-        super('MainMenu');
+        super('LobbyState');
     }
 
     create ()
