@@ -2,7 +2,7 @@ import { Boot, MenuState } from './scenes/MenuState';
 import { Preloader } from './scenes/Preloader';
 import { LobbyState } from './scenes/LobbyState';
 import { JoinState } from './scenes/JoinState';
-import { Game } from './scenes/PlayState';
+import { PlayState } from './scenes/PlayState';
 import { AUTO, Game as PhaserGame, Scale } from 'phaser';
 
 //  Find out more information about the Game Config at:
@@ -13,6 +13,9 @@ const config = {
     height: 768,
     parent: 'game-container',
     backgroundColor: '#028af8',
+    dom: {
+        createContainer: true
+    },
     scale: {
         mode: Scale.FIT,
         autoCenter: Scale.CENTER_BOTH
@@ -23,7 +26,7 @@ const config = {
         MenuState,
         LobbyState,
         JoinState,
-        Game,
+        PlayState,
     ]
 };
 

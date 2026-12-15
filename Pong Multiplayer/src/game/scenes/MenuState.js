@@ -70,7 +70,9 @@ export class MenuState extends Scene
             fontFamily: 'Arial',
             fontSize: 24,
             color: '#ffffff',
-            align: 'center'
+            align: 'center',
+                        stroke: '#000000',
+            strokeThickness: 4,
         }).setOrigin(0.5);
 
         container.add([ button, text ]);
