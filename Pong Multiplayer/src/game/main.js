@@ -1,9 +1,9 @@
-import { Boot } from './scenes/Boot';
-import { Game as MainGame } from './scenes/Game';
-import { GameOver } from './scenes/GameOver';
-import { MainMenu } from './scenes/MainMenu';
+import { Boot } from './scenes/MenuState';
 import { Preloader } from './scenes/Preloader';
-import { AUTO, Game, Scale } from 'phaser';
+import { MainMenu } from './scenes/LobbyState';
+import { Game } from './scenes/PlayState';
+import { GameOver } from './scenes/JoinState';
+import { AUTO, Game as PhaserGame, Scale } from 'phaser';
 
 //  Find out more information about the Game Config at:
 //  https://docs.phaser.io/api-documentation/typedef/types-core#gameconfig
@@ -21,14 +21,14 @@ const config = {
         Boot,
         Preloader,
         MainMenu,
-        MainGame,
+        Game,
         GameOver
     ]
 };
 
 const StartGame = (parent) => {
 
-    return new Game({ ...config, parent });
+    return new PhaserGame({ ...config, parent });
 
 }
 
